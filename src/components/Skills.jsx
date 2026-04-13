@@ -7,33 +7,33 @@ function Skills() {
 
   const skillCategories = [
     {
-      title: 'Frontend',
+      title: 'Programming & Frameworks',
       skills: [
-        { name: 'Angular', level: 90 },
-        { name: 'JavaScript', level: 85 },
-        { name: 'TypeScript', level: 80 },
-        { name: 'HTML/CSS', level: 95 },
-        { name: 'React', level: 75 },
+        { name: 'Python (Django, FastAPI)', level: 90 },
+        { name: 'PHP (Laravel)', level: 88 },
+        { name: 'C# (ASP.NET)', level: 82 },
+        { name: 'JavaScript / TypeScript', level: 85 },
+        { name: 'React / Angular', level: 84 },
       ]
     },
     {
-      title: 'Backend',
+      title: 'Frontend & Databases',
       skills: [
-        { name: 'Python', level: 85 },
-        { name: 'C#', level: 80 },
-        { name: 'Laravel', level: 85 },
-        { name: 'Mysql', level: 75 },
-        { name: 'PostgreSQL', level: 70 },
+        { name: 'React (Vite)', level: 85 },
+        { name: 'Angular', level: 85 },
+        { name: 'HTML / CSS / Bootstrap', level: 90 },
+        { name: 'MySQL', level: 82 },
+        { name: 'SQL Server', level: 75 },
       ]
     },
     {
       title: 'Tools & Others',
       skills: [
-        { name: 'Git', level: 90 },
-        { name: 'Docker', level: 70 },
-        { name: 'AWS', level: 65 },
-        { name: 'Figma', level: 75 },
-        { name: 'CI/CD', level: 70 },
+        { name: 'Git / GitHub', level: 90 },
+        { name: 'Docker', level: 75 },
+        { name: 'REST APIs', level: 88 },
+        { name: 'WordPress', level: 80 },
+        { name: 'IT Support & Troubleshooting', level: 84 },
       ]
     }
   ];
@@ -73,7 +73,7 @@ function Skills() {
     <section id="skills" className="skills" ref={sectionRef}>
       <div className="container">
         <h2 className={`section-title ${isVisible ? 'visible' : ''}`}>
-          My <span className="title-highlight">Skills</span>
+          Technical <span className="title-highlight">Skills</span>
         </h2>
 
         <div className="skills-grid">
@@ -106,11 +106,12 @@ function Skills() {
         </div>
 
         <div className={`tech-tags ${isVisible ? 'visible' : ''}`}>
-          <h3 className="tags-title">Technologies I Work With</h3>
+          <h3 className="tags-title">Core Technologies</h3>
           <div className="tags-container">
             {['React', 'C#', 'TypeScript', 'Python', 'MySql', 'PostgreSQL', 
-              'AWS', 'Docker', 'Git', 'Express', 'Vue.js', 'Laravel', 'GraphQL', 
-              'Redis', 'Kubernetes', 'Tailwind CSS'].map((tech, index) => (
+              'Laravel', 'Django', 'FastAPI', 'ASP.NET', 'Angular', 'Bootstrap',
+              'MySQL', 'SQL Server', 'Docker', 'GitHub', 'REST API', 'Cursor',
+              'WordPress', 'Canva', 'Photoshop', 'Adobe Premiere Pro'].map((tech, index) => (
               <span key={index} className="tech-tag">{tech}</span>
             ))}
           </div>

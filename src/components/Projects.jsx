@@ -7,50 +7,26 @@ function Projects() {
 
   const projects = [
     {
-      title: 'Student Registration System',
-      description: 'A full-stack student registration system, a solution with a CRUD system which creates ,reads ,updates and deletes a student, user authentication, and admin dashboard.',
-      technologies: ['Angular', 'Django', 'Mysqlite','Typescript'],
-      image: '📚',
+      title: 'Full-Stack Developer',
+      description: 'GitPlus Limited, Accra, Ghana (July 2024 - Present). Designed and developed scalable payment systems and internal business applications using Laravel, including backend logic, database architecture, responsive interfaces, and secure payment workflows.',
+      technologies: ['Laravel', 'MySQL', 'Payment Integrations', 'REST APIs'],
+      image: '💼',
       link: '#',
       github: 'https://github.com/herbs61/Student-Registration'
     },
     {
-      title: 'Task Management App',
-      description: 'A collaborative task management application with real-time updates and team collaboration features.',
-      technologies: ['React', 'TypeScript', 'Firebase', 'Material-UI'],
-      image: '📋',
+      title: 'Software Development Intern',
+      description: 'Tollsoft, Accra, Ghana (July 2023 - October 2023). Contributed to Angular and ASP.NET projects by implementing features, fixing bugs, and supporting testing and debugging in an agile environment.',
+      technologies: ['Angular', 'ASP.NET', 'Testing', 'Debugging'],
+      image: '🧩',
       link: '#',
       github: '#'
     },
     {
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for social media metrics with data visualization and reporting tools.',
-      technologies: ['Vue.js', 'Python', 'PostgreSQL', 'Chart.js'],
-      image: '📊',
-      link: '#',
-      github: '#'
-    },
-    {
-      title: 'Weather Forecast App',
-      description: 'Beautiful weather application with location-based forecasts and interactive maps.',
-      technologies: ['React', 'OpenWeather API', 'CSS3', 'Geolocation'],
-      image: '🌤️',
-      link: '#',
-      github: '#'
-    },
-    {
-      title: 'Blog Platform',
-      description: 'Modern blogging platform with markdown support, syntax highlighting, and SEO optimization.',
-      technologies: ['Next.js', 'MDX', 'Tailwind CSS', 'Vercel'],
-      image: '✍️',
-      link: '#',
-      github: '#'
-    },
-    {
-      title: 'Fitness Tracker',
-      description: 'Comprehensive fitness tracking app with workout plans, progress tracking, and nutrition logging.',
-      technologies: ['React Native', 'Node.js', 'MongoDB', 'GraphQL'],
-      image: '💪',
+      title: 'Intern Developer',
+      description: 'Melvic Technologies, Accra, Ghana (February 2022 - March 2022). Developed and maintained WordPress-based client websites and created multimedia and marketing assets.',
+      technologies: ['WordPress', 'Canva', 'Photoshop', 'Adobe Premiere Pro'],
+      image: '🛠️',
       link: '#',
       github: '#'
     }
@@ -80,13 +56,13 @@ function Projects() {
   }, []);
 
   return (
-    <section id="projects" className="projects" ref={sectionRef}>
+    <section id="experience" className="projects" ref={sectionRef}>
       <div className="container">
         <h2 className={`section-title ${isVisible ? 'visible' : ''}`}>
-          Featured <span className="title-highlight">Projects</span>
+          Professional <span className="title-highlight">Experience</span>
         </h2>
         <p className={`section-subtitle ${isVisible ? 'visible' : ''}`}>
-          A collection of projects I've worked on, showcasing my skills and creativity
+          Practical experience delivering production-ready solutions across the web stack
         </p>
 
         <div className="projects-grid">
@@ -113,7 +89,7 @@ function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Live Demo</span>
+                  <span>Project Link</span>
                   <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                     <path d="M4.167 15.833L15.833 4.167M15.833 4.167H6.667M15.833 4.167V13.333" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>

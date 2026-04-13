@@ -61,7 +61,7 @@ function Contact() {
           Get In <span className="title-highlight">Touch</span>
         </h2>
         <p className={`section-subtitle ${isVisible ? 'visible' : ''}`}>
-          I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+          Open to discussing new projects, software roles, and collaborative opportunities.
         </p>
 
         <div className="contact-content">
@@ -85,6 +85,13 @@ function Contact() {
                 <div>
                   <h4>Location</h4>
                   <p>Greater Accra, Ghana</p>
+                </div>
+              </div>
+              <div className="contact-item">
+                <div className="contact-icon">📞</div>
+                <div>
+                  <h4>Phone</h4>
+                  <p>+233 257975980 / +233 503188400</p>
                 </div>
               </div>
             </div>
